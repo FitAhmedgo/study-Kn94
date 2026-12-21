@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ملف المذاكرة</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h1 class="title">ملف مذاكرتك</h1>
+<main>
+  <p>ارفع المادة وخد ملفين PDF عربي وإنجليزي، كل سؤال وإجابته جنبه.</p>
+  <form>
+    <label>اسم المادة والكورس <input name="course" required maxlength="120"></label>
+    <label>ملفات PDF (لحد 5 ملفات، كل واحد 20 ميجا) <input name="files" type="file" accept="application/pdf" multiple required></label>
+    <button>جهز ملف المذاكرة</button>
+  </form>
+  <p id="status" aria-live="polite"></p>
+  <div id="links" hidden><a id="a">نزّل تصميم العمودين</a><a id="b">نزّل تصميم الدفتر</a><p>اللينكات بتتمسح بعد نص ساعة.</p></div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
